@@ -8,7 +8,7 @@ const Header = () => {
         <img className="profile-pic" alt="me" src="/images/me.jpg" />
         <div className="header-banner">
           <div className="header">Alexa Varady</div>
-          <div className="subheader">Software Developer</div>
+          <div className="subheader">Senior Software Engineer</div>
           <div className="d-flex flex-wrap gap-3 mt-3">
             <a
               className="btn btn-social"
